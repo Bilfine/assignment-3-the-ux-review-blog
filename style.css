@@ -1,0 +1,2355 @@
+/* common style */
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+:root{
+    --white: #fff;
+    --color1: #F92C36;
+    --color2: #2B7FFF;
+    --color3: #AD46FF;
+}
+html{
+    scroll-behavior: smooth;
+}
+.space{
+    height: 100px;
+}
+.space-sec1{
+    height: 200px;
+}
+.align{
+    width: 85%;
+    margin: 0 auto;
+}
+body{
+    font-family:  EXO, sans-serif;
+}
+.border{
+    border: 5px solid black;
+}
+.box{
+    box-shadow: 4px 4px 0 black;
+}
+.color1{
+    color:#F92C36;
+}
+.color2{
+    color: #2B7FFF;
+}
+.color3{
+    color: #AD46FF;
+}
+.sticky{
+    position: sticky;
+    top: 60px;
+}
+
+/* ========================================= navbar ==========================================*/
+
+.navbar{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid black;
+    border-radius: 15px;
+    padding: 12px 15px;
+
+    position: fixed;
+    top: 20px;
+
+    left: 50%;
+    transform: translateX(-50%);
+
+    z-index: 10000;
+    background-color: var(--white);
+}
+.logo:hover{
+    cursor: pointer;
+}
+.logo span{
+    font-size: 28px;
+    font-weight: 800;
+    line-height: 36px;
+}
+.logo-diff{
+    color: #f97200;
+}
+.layer-15{
+    margin: 0 15px;
+}
+.nav-list{
+    display: flex;
+    /* background-color: teal; */
+}
+.nav-list i{
+    color: #D1D5DC;
+    font-size: 14px;
+    font-weight: 600;
+}
+.nav-list a{
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+    color: black;
+    transition: color 0.2s;
+}
+.nav-list a:hover{
+    color:#f97200;
+}
+.subscribe .btn{
+    padding: 10px;
+    background-color: #FFD15B;
+    border-radius: 25px;
+    border: 2px solid black;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 20px;
+    transition: transform 0.2s;
+}
+.subscribe .btn:hover{
+    transform: translateX(5px) translateY(5px);
+    cursor: pointer;
+}
+
+/* ========================================= section1 ==========================================*/
+
+#section1{
+    background-color: #FFF085;
+    border-bottom: 4px solid black;
+}
+/* .space-nav{
+    background-color: #FFF085;
+    border-top: 3px solid black;
+} */
+.sec1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+}
+.sqr1{
+    width: 100px;
+    height: 100px;
+    background-color: #FFDC7D;
+    position: absolute;
+    right: 60px;
+    top: 200px;
+
+    transform: rotate(-30deg);
+}
+.sqr2{
+    width: 120px;
+    height: 120px;
+    background-color: #E5D877;
+    position: absolute;
+    left: 30px;
+    top: 60px;
+
+    transform: rotate(15deg);
+}
+/* .layer-17{
+    background-color: tan;
+} */
+.layer-17.yes{
+    margin-right: 15px;
+    position: relative;
+    /* background-color: teal; */
+}
+.cap-sec1{
+    /* background-color: palevioletred; */
+    width: 45%;
+    padding: 30px 0;
+}
+.img-sec1{
+    /* background-color: red; */
+    width: 55%;
+}
+.img-sec1 .layer-17 #img img{
+    width: 80%;
+    height: 400px;
+    border: 5px solid black;
+    box-shadow: 5px 5px 0 black;
+    transform: rotate(3deg);
+
+    transition: transform 0.2s;
+}
+.img-sec1 .layer-17 #img img:hover{
+    transform: translateX(-3px) translateY(-3px) rotate(3deg);
+}
+.img-sec1 .layer-17 #img{
+    position: relative;
+    display: flex;
+    justify-content: end;
+    /* background-color: #00C950; */
+}
+.sec1-stick{
+    padding:8px;
+    background-color: #FB2C36;
+
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    color: #fff;
+
+    border: 2px solid black;
+    box-shadow: 3px 3px 0 black;
+
+    position: absolute;
+    right: -22px;
+    top: -10px;
+
+    transform: rotate(15deg);
+}
+.cap-sec1 h2{
+    font-size: 65px;
+    font-weight: 900;
+    line-height: 80px;
+    color: #000;
+
+    text-shadow: 3px 3px 0 #33301B;
+}
+.cap-sec1 .span1{
+    text-shadow: 3px 3px 0 #33301B;
+    font-size: 60px;
+    font-weight: 900;
+    line-height: 90px;
+    color: #e7000b;
+    display: block;
+}
+.cap-sec1 .span2{
+    text-shadow: 3px 3px 0 #33301B;
+    font-size: 60px;
+    font-weight: 900;
+    line-height: 90px;
+    color: #155dfc;
+    display: block;
+}
+.cap-sec1 p{
+    font-size: 24px;
+    font-weight: 500;
+    line-height: 32px;
+    
+    border: 2px solid black;
+    box-shadow: 3px 3px 0 black;
+
+    margin-top: 35px;
+    padding: 15px;
+
+    background-color: var(--white);
+}
+.trending{
+    position: absolute;
+    top: -80px;
+    left: 0px;
+
+    color: var(--white);
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 16px;
+
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+    background-color: black;
+    box-shadow: 3px 3px 0 black;
+
+    transform: rotate(-3deg);
+}
+.cap-sec1 .buttons{
+    /* background-color: teal; */
+    padding: 30px 0;
+    display: flex;
+    gap: 15px;
+}
+.cap-sec1 .buttons .button1{
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    padding: 15px;
+    color: var(--white);
+    border: none;
+    background-color: black;
+    box-shadow: 6px 6px 0 black;
+
+    transition: transform 0.2s, box-shadow 0.2s;
+    width: 40%
+}
+.cap-sec1 .buttons .button2{
+    width: 40%;
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 28px;
+    padding: 12px;
+    border: 4px solid black;
+    background-color: var(--white);
+    box-shadow: 5px 5px 0 black;
+
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.cap-sec1 .buttons .button1:hover, 
+.cap-sec1 .buttons .button2:hover{
+    box-shadow: none;
+    transform: translateX(6px) translateY(6px);
+    cursor: pointer;
+}
+
+/* ========================================= section2 ==========================================*/
+/* =============================left============================== */
+
+.sec2{
+    display:flex;
+    /* background-color: teal; */
+}
+.layer-1{
+    margin: 20px;
+    /* background-color: yellow; */
+}
+.layer-1 .top{
+    /* background-color: aqua; */
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 20px;
+}
+.left{
+    width:65%;
+    /* background-color: red; */
+}
+.right{
+    width:35%;
+    /* background-color: #AD46FF; */
+}
+.top h3{
+    font-size: 40px;
+    font-weight: 900;
+    line-height: 48px;
+}
+.top div{
+    background-color: black;
+    color: var(--white);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    padding: 0 5px;
+
+    transform: rotate(3deg);
+}
+.layer-2{
+    display:flex;
+    padding: 20px;
+    margin: 35px 0;
+    transition: transform 0.4s;
+}
+.layer-2:hover{
+    transform: translateY(-3px) translateX(-3px);
+}
+.first .layer-2:hover .cap h4{
+    color: var(--color1);
+}
+.second .layer-2:hover .cap h4{
+    color: var(--color2);
+}
+.third .layer-2:hover .cap h4{
+    color: var(--color3);
+}
+.layer-2 .image{
+    width: 30%;
+    position:relative;
+    /* background-color: tan; */
+    padding: 20px 0;
+}
+.image img{
+    width:100%;
+    height: 60%;
+    border: 2px solid black;
+}
+.sticker{
+    position: absolute;
+    top: 10px;
+    right: -12px;
+    color: var(--white);
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 16px;
+
+    border: 2px solid black;
+    padding: 5px;
+    text-align: center;
+}
+.first .sticker{
+    background-color: var(--color1);
+    transform: rotate(12deg); 
+}
+.second .sticker{
+    background-color: var(--color2);
+    transform: rotate(-8deg); 
+}
+.third .sticker{
+    top: 18px;
+    background-color: var(--color3);
+    transform: rotate(30deg); 
+    width: 50px;
+}
+.layer-2 .cap{
+    /* background-color: brown; */
+    padding: 20px 25px;
+}
+.layer-2 .cap .div1{
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 16px;
+
+    border: 2px solid black;
+    padding: 5px;
+    text-align: center;
+    box-shadow: 3px 3px 0 black;
+    margin-bottom: 10px;
+}
+.first .div1{
+    width: 50px;
+    background-color: #FFDF20;
+    transform: rotate(-3deg);
+}
+.second .div1{
+    width: 60px;
+    background-color: #7BF1A8;
+    transform: rotate(2deg);
+}
+.third .div1{
+    width: 70px;
+    background-color: #FDA5D5;
+    transform: rotate(-5deg);
+}
+.layer-2 .cap h4{
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 32px;
+}
+.cap p{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 29px;
+    margin-top: 16px;
+}
+.cap .spans{
+    display: flex;
+    justify-content: space-between;
+    /* background-color: #FFDF20; */
+    padding-top: 18px;
+}
+.cap .spans div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 20px;
+}
+.cap .spans .like{
+    color: #E7000B;
+}
+.btn2{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+    /* background-color: #AD46FF; */
+}
+.btn2 button{
+    padding: 12px;
+    font-size: 20px;
+    font-weight:bold;
+    line-height: 28px;
+    color: var(--white);
+    background-color: black;
+    border:none;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.btn2 .box{
+    box-shadow: 5px 5px 0 black;
+}
+.btn2 button:hover{
+    box-shadow: none;
+    transform: translateX(5px) translateY(5px);
+    cursor:pointer;
+}
+
+/* ===============================right=========================== */
+
+.right .border{
+    border: 4px solid black;
+}
+.right .box{
+    box-shadow: 5px 5px 0 black;
+}
+.layer-3{
+    margin:35px 0;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 35px;
+}
+.layer-3 h4{
+    font-size: 25px;
+    font-weight: 900;
+    line-height: 36px;
+}
+.layer-4{
+    margin: 18px 0;
+    display: flex;
+}
+.layer-4 span{
+    font-size: 36px;
+    font-weight: 900;
+    line-height: 40px;
+    margin-right: 10px;
+}
+.layer-4 .detail h5{
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 28px;
+}
+.f h5:hover{
+    cursor: pointer;
+    color: var(--color1)
+}
+.s h5:hover{
+    cursor: pointer;
+    color: var(--color2)
+}
+.th h5:hover{
+    cursor: pointer;
+    color: var(--color3)
+}
+.layer-4 .detail p{
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #525252;
+}
+.category-list{
+    display: flex;
+    flex-direction: column;
+}
+.layer-5{
+    margin: 10px 0;
+    border: 2px solid black;
+    padding: 15px;
+
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+}
+.category-list .f{
+    background-color: #FEF9C2;
+    transition: transform 0.3s;
+}
+.category-list .f:hover{
+    cursor: pointer;
+    background-color: gold;
+    transform: scaleX(1.02) scaleY(1.02);
+    box-shadow: 5px 5px 0 black;
+}
+.category-list .s{
+    background-color: #DBFCE7;
+    transition: transform 0.3s;
+}
+.category-list .s:hover{
+    cursor: pointer;
+    background-color: #7BF1A8;
+    transform: scaleX(1.02) scaleY(1.02);
+    box-shadow: 5px 5px 0 black;
+}
+.category-list .th{
+    background-color: #FCE7F3;
+    transition: transform 0.3s;
+}
+.category-list .th:hover{
+    cursor: pointer;
+    background-color: #FDA5D5;
+    transform: scaleX(1.02) scaleY(1.02);
+    box-shadow: 5px 5px 0 black;
+}
+.category-list .fif{
+    background-color: #DBEAFE;
+    transition: transform 0.3s;
+}
+.category-list .fif:hover{
+    cursor: pointer;
+    background-color: #94befe;
+    transform: scaleX(1.02) scaleY(1.02);
+    box-shadow: 5px 5px 0 black;
+}
+.category-list .si{
+    background-color: #F3E8FF;
+    transition: transform 0.3s;
+}
+.category-list .si:hover{
+    cursor: pointer;
+    background-color: #d5b1fd;
+    transform: scaleX(1.02) scaleY(1.02);
+    box-shadow: 5px 5px 0 black;
+}
+
+/* ========================================= section3 ==========================================*/
+
+.section3{
+    background-color: #FFD230;
+    padding-bottom:80px;
+    border-top: 4px solid black;
+    border-bottom: 4px solid black;
+
+    position: relative;
+    z-index: 0;
+}
+.square1{
+    width: 150px;
+    height: 150px;
+    background-color: #E5BD2B;
+
+    position:absolute;
+    top:35px;
+    right:35px;
+
+    transform: rotate(-45deg);
+    z-index: -1;
+}
+.square2{
+    width: 120px;
+    height: 120px;
+    background-color: #FFC131;
+
+    position:absolute;
+    bottom:40px;
+    left:35px;
+
+    transform: rotate(-15deg);
+
+    z-index: -1;
+}
+.parent{
+    display:flex;
+    justify-content: center;
+}
+.layer-16{
+    /* background-color: teal; */
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    border: 3px solid black;
+    box-shadow: 6px 6px 0 black;
+    transition: transform 0.3s;
+}
+.layer-16:hover{
+    transform: translateX(-5px) translateY(-5px);
+    cursor: pointer;
+}
+.layer-16:hover .person1 h3{
+    color: var(--color1)
+}
+
+.layer-16:hover .person2 h3{
+    color: var(--color2)
+}
+.layer-16:hover .person3 h3{
+    color: var(--color3)
+}
+.stick{
+    padding: 5px;
+    border: 2px solid black;
+
+    position: absolute;
+
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 16px;
+    color: #fff;
+}
+.person1 .stick{
+    top:10px;
+    right:10px;
+    transform: rotate(15deg);
+    background-color: var(--color1);
+}
+.person2 .stick{
+    top:10px;
+    right:10px;
+    transform: rotate(-10deg);
+    background-color: var(--color2);
+}
+.person3 .stick{
+    top:10px;
+    right:10px;
+    transform: rotate(45deg);
+    background-color: var(--color3);
+}
+.person{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* background-color: red; */
+    padding: 15px 0;
+    position: relative;
+}
+.person h3{
+    font-size: 25px;
+    font-weight: 900;
+    line-height: 36px;
+    margin-top: 15px;
+    margin-bottom: 6px;
+}
+.person p{
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 24px;
+    color: #525252;
+}
+.person-web{
+    display: flex;
+    gap: 10px;
+}
+.person-web i{
+    background-color: black;
+    color: var(--white);
+    padding:15px;
+    margin-top: 30px;
+    transition: transform 0.2s;
+}
+.person-web .fa-twitter:hover{
+    background-color: #1DA1F2;
+}
+.person-web .fa-linkedin-in:hover{
+    background-color: #0A66C2;
+}
+.person-web .fa-instagram:hover{
+    background-color: #E1306C;
+}
+.person-web i:hover{
+    transform: scale(1.05);
+    box-shadow: 5px 5px 0 black;
+    border: 2px solid black;
+}
+.descripe{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* background-color: #CCB21A; */
+    padding: 12px;
+
+    text-align: center;
+}
+.descripe p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 26px;
+}
+.person img{
+    width: 35%;
+    border: 4px solid black;
+}
+.layer-16.yes{
+    margin-right: 25px;
+}
+/* ========================================= section4 ==========================================*/
+
+.sec4 .cap-sec4, .sec3 .cap-sec3{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap:15px;
+    /* background-color: #E7000B; */
+    padding: 60px 15px;
+}
+.cap-sec4 h3, .cap-sec3 h3{
+    font-size: 42px;
+    font-weight: 900;
+    line-height: 48px;
+}
+.cap-sec4 p, .cap-sec3 p{
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 28px;
+    color: #525252;
+}
+.cap-sec4 div, .cap-sec3 div{
+    background-color: black;
+    height: 8px;
+    width: 150px;
+}
+.cont{
+    display: flex;
+}
+.leftt{
+    width:50%;
+    /* background-color: red; */
+}
+.rightt{
+    width:50%;
+}
+.layer-6{
+    /* background-color: teal; */
+    margin:20px;
+    padding: 10px;
+}
+.layer-7{
+    /* background-color: tan; */
+    margin: 30px 0;
+}
+.leftt h4{
+    font-size: 30px;
+    font-weight: 900;
+    line-height: 40px;
+}
+.leftt .caption{
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 33px;
+}
+.leftt .caption.border{
+    border: 2px solid black;
+    padding: 15px;
+}
+.icons span{
+    font-size: 18px;
+    line-height: 28px;
+}
+.layer-7 .btn2{
+    justify-content: start;
+    padding: 10px 0;
+    /* background-color: #AD46FF; */
+}
+.layer-7 .btn2 button{
+    padding: 30px;
+    font-size: 24px;
+}
+.icons i{
+    width:50px;
+    text-align: center;
+}
+.icon-check i{
+    border: 2px solid black;
+    padding: 14px;
+    background-color: #FB2C36;
+    color:var(--white)
+}
+.icon-discord i{
+    border: 2px solid black;
+    padding: 14px;
+    background-color: #2B7FFF;
+    color:var(--white)
+}
+.icon-star i{
+    border: 2px solid black;
+    padding: 14px;
+    background-color: #AD46FF;
+    color:var(--white)
+}
+.icon-pencil i{
+    border: 2px solid black;
+    padding: 14px;
+    background-color: #00C950;
+    color:var(--white)
+}
+.layer-8{
+    /* background-color: palevioletred; */
+    margin:20px 0;
+}
+.layer-9{
+    /* background-color: tan; */
+    margin-top:30px;
+    border:2px solid black;
+    padding: 0 20px;
+}
+.layer-10{
+    /* background-color: green; */
+    margin-top: 10px;
+}
+.img9{
+    display: flex;
+    align-items: center;
+    /* background-color: red; */
+}
+.img9 .image{
+    display: flex;
+    align-items: center;
+    width:12%;
+    /* background-color: #d5b1fd; */
+    padding-right: 10px;
+}
+
+.img-cap{
+    width:88%;
+    /* background-color: #00C950; */
+    padding: 10px;
+}
+.img-cap .name{
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 28px;
+}
+.img-cap .carer{
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 20px;
+    color: #525252;
+}
+.rightt .layer-6.border{
+    border: 4px solid black;
+}
+.rightt .layer-6.box{
+    box-shadow: 8px 8px 0 black;
+}
+.rightt .layer-6 h5{
+    font-size: 30px;
+    font-weight: 900;
+    line-height: 36px;
+}
+.rightt .layer-6{
+    padding: 35px;
+}
+.layer-10 .content{
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 29px;
+}
+
+/* ========================================= footer ==========================================*/
+
+footer{
+    background-color: black;
+    color: var(--white);
+    padding: 60px 30px;
+}
+.top-f{
+    /* background-color: teal; */
+    display: flex;
+    /* justify-content: space-between; */
+}
+.layer-13.yes{
+    /* background-color: aqua; */
+    margin-right: 40px;
+}
+.one{
+    /* background-color: red; */
+    width: 40%;
+    padding-bottom: 15px;
+}
+.one h1{
+    font-size: 30px;
+    font-weight: 900;
+    line-height: 36px;
+    margin-bottom: 40px;
+}
+.one p, .three p{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 29px;
+}
+.one .layer-13 i{
+    background-color: var(--white);
+    padding:12px;
+    color: black;
+}
+.two{
+    /* background-color: palevioletred; */
+    width: 20%;
+    padding-bottom: 15px;
+}
+.two .layer-12{
+    display: flex;
+    flex-direction: column;
+    /* background-color: brown; */
+    margin: 16px 0;
+}
+.two h4, .three h4{
+    font-size: 24px;
+    font-weight: 900;
+    line-height: 40px;
+    margin-bottom: 30px;
+}
+.two a{
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 28px;
+    color: var(--white);
+    transition: color 0.2s;
+}
+.two a:hover{
+    color:#ffdf20;
+}
+.three{
+    /* background-color: #AD46FF; */
+    width: 40%;
+    padding-bottom: 15px;
+}
+.input-group{
+    display: flex;
+    flex-direction: column;
+    /* background-color: chartreuse; */
+    padding: 20px 0;
+    gap: 10px;
+}
+.input-group .email{
+    padding: 18px;
+    background-color: transparent;
+    border: none;
+    border: 1px solid #fff;
+    
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 28px;
+
+}
+.input-group .btn{
+    padding: 18px;
+    background-color: #ffdf20;
+    color: black;
+    
+    border: none;
+    border-right: 5px solid #CCB21A;
+    border-bottom: 5px solid #CCB21A;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 28px;
+
+    transition: transform 0.2s;
+}
+.input-group .btn:hover{
+    transform: translateX(5px) translateY(5px);
+    background-color: goldenrod;
+    cursor: pointer;
+}
+.line{
+    width: 100%;
+    height: 5px;
+    background-color: var(--white);
+}
+.bottom-f{
+    display: flex;
+    justify-content: space-between;
+    /* background-color: teal; */
+    padding: 30px 0;
+}
+.bottom-f p{
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 28px;
+}
+.bottom-links{
+    display: flex;
+    /* background-color: #E7000B; */
+}
+.bottom-links a{
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+    transition: color 0.2s;
+    color: var(--white);
+}
+.bottom-links a:hover{
+    color:#ffdf20;
+}
+/* .layer-14{
+    background-color: palevioletred;
+} */
+.layer-14.yes{
+    margin-right: 50px;
+}
+
+/* responsive */
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ========================================= responsive ==========================================*/
+
+/* Mobile */
+@media screen and (max-width: 576px){
+
+    .space{
+        height: 40px;
+    }
+    .align{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .navbar{
+        width: 95%;
+    }
+    .cont{
+        display: flex;
+        flex-direction: column;
+    }
+    .leftt{
+        width: 100%;
+    }
+    .rightt{
+        width: 100%;
+    }
+    .sec2{
+        display:flex;
+        flex-direction: column;
+        /* background-color: teal; */
+    }
+    .right{
+        width: 100%;
+    }
+    .left{
+        width: 100%;
+    }
+    .icons span{
+        font-size: 8px;
+        line-height: 15px;
+    }
+    .icons i{
+       width:30px;
+       padding:5px;
+        text-align: center;
+        font-size: 10px;
+    }
+
+    .layer-15 i{
+        font-size: 10px;
+    }
+    .layer-7 .btn2{
+        padding: 0px 0;
+        /* background-color: #AD46FF; */
+    }
+    .layer-7 .btn2 button{
+        padding: 14px;
+        font-size: 12px;
+    }
+    .leftt .caption{
+        font-size: 12px;
+        line-height: 16px;
+    }
+    .leftt h4{
+        font-size: 15px;
+    }
+    .layer-10 .content{
+        font-size: 10px;
+        line-height: 15px;
+    }
+    .img-cap .name{
+        font-size: 12px;
+        line-height: 12px;
+    }
+    .img-cap .carer{
+        font-size: 8px;
+    }
+    .rightt .layer-6 h5{
+        font-size: 15px;
+        line-height: 16px;
+    }
+    .layer-9{
+        padding: 0 15px;
+    }
+    .img9 .image{
+        width:40%;
+        /* background-color:#E1306C; */
+        padding-right: 8px;
+        padding-bottom: 10px;
+    }
+    .layer-2 .image{
+        width: 100%;
+    }
+    .layer-2{
+        display:flex;
+        flex-direction: column;
+        padding: 10px;
+        margin: 35px 0;
+        transition: transform 0.4s;
+    }
+    .layer-2 .cap{
+        /* background-color: brown; */
+        padding: 5px 10px;
+    }
+    .left .btn2{
+        padding: 5px 10px 10px 10px;
+    }
+    .trend h4{
+        font-size: 16px;
+    }
+    .layer-3{
+        padding: 20px 20px;
+    }
+    .layer-4 span{
+        font-size: 28px;
+    }
+    .layer-4 .detail h5{
+        font-size: 14px;
+    }
+    .layer-4 .detail p{
+        font-size: 12px;
+    }
+    .category h4{
+        font-size: 16px;
+    }
+    .category .layer-5{
+        font-size: 14px;
+        padding:10px;
+    }
+    .btn2 button{
+        padding: 10px;
+        font-size: 18px;
+    }
+    .cap-sec4 h3, .cap-sec3 h3{
+        font-size: 20px;
+        line-height: 15px;
+    }
+    .cap-sec4 p, .cap-sec3 p{
+        font-size: 12px;
+        line-height: 15px;
+    }
+    .cap-sec4 div, .cap-sec3 div{
+        width: 90px;
+    }
+    .cap-sec1 .buttons{
+        /* background-color: tan; */
+        width: 100%;
+    }
+    .cap-sec1 .buttons .button1{
+        width: 50%;
+        font-size: 14px;
+        padding: 6px;
+    }
+    .cap-sec1 .buttons .button2{
+        width: 50%;
+        font-size: 14px;
+        padding: 6px;
+    }
+    .nav-list a{
+        font-size: 6px;
+    }
+    .logo span{
+        font-size: 18px;
+    }
+    .subscribe .btn{
+        padding: 6px;
+        font-size: 10px;
+    }
+    .top h3{
+        font-size: 15px;
+    }
+    .top div{
+        font-size: 8px;
+        padding: 0px 0px;
+        height: 30px;
+    }
+    .cap-sec1 .layer-17{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .cap-sec1 h2{
+        font-size: 40px;
+    }
+    .cap-sec1 p{
+        font-size: 15px;
+    }
+    .cap-sec1 .span1, .cap-sec1 .span2{
+        font-size: 30px;
+        line-height: 40px;
+    }
+    /* parent of trending who have relative position */
+    .layer-17.yes{
+        /* background-color: teal; */
+        margin-right: 0px;
+    }
+    .trending{
+        top: -440px;
+        left: -3px;
+        z-index: 2;
+        padding: 5px;
+        font-size: 10px;
+        transform: rotate(-15deg);
+    }
+    .sec1-stick{
+        padding:2px;
+        font-size: 10px;
+        right: 0px;
+        top: -10px;
+        z-index: 2;
+        transform: rotate(20deg);
+    }
+    .layer-2 .cap h4{
+        font-size: 10px;
+        line-height: 25px;
+    }
+    .cap .spans div{
+        font-size: 7px;
+        /* background-color: #00C950; */
+        line-height: 15px;
+    }
+    .cap p{
+        font-size: 10px;
+        line-height: 15px;
+        margin-top: 10px;
+    }
+    .square1{
+        width: 120px;
+        height: 120px;
+        transform: rotate(-35deg);
+    }
+    .square2{
+        width: 100px;
+        height: 100px;
+        bottom:20px;
+
+        transform: rotate(-15deg);
+    }
+    .sqr1{
+        right: 40px;
+        top: 90px;
+        transform: rotate(-25deg);
+    }
+    .sqr2{
+        width: 100px;
+        height: 100px;
+        left: 30px;
+        top: 650px;
+        transform: rotate(-15deg);
+    }
+    .parent{
+        display:flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .parent .child{
+        width: 95%;
+        /* background-color: teal; */
+    }
+    .layer-16.yes{
+        margin-bottom: 28px;
+        margin-right: 0px;
+    }
+    .stick{
+        padding: 3px;
+        font-size: 10px;
+        line-height: 14px;
+    }
+    .person1 .stick{
+        top:10px;
+        right: 5px;
+        transform: rotate(15deg);
+        background-color: var(--color1);
+    }
+    .person2 .stick{
+        top:10px;
+        right:5px;
+        transform: rotate(-10deg);
+        background-color: var(--color2);
+
+        width: 50px;
+        text-align: center;
+    }
+    .person3 .stick{
+        top:10px;
+        right:5px;
+        transform: rotate(30deg);
+        background-color: var(--color3);
+
+        width: 50px;
+        text-align: center;
+    }
+    .person h3{
+        font-size: 20px;
+        font-weight: 900;
+        line-height: 30px;
+    }
+    .person p{
+        font-size: 14px;
+        line-height: 20px;
+    }
+    .descripe p{
+        font-size: 15px;
+    }
+
+    .top-f{
+        /* background-color: teal; */
+        display: flex;
+        flex-direction: column;
+        /* justify-content: space-between; */
+    }
+    .one, .two, .three{
+        width: 100%;
+    }
+    .two h4, .three h4{
+        font-size: 16px;
+        line-height: 40px;
+        margin-bottom: 18px;
+    }
+    .one p, .three p{
+        font-size: 14px;
+        line-height: 20px;
+    }
+    .two a{
+        font-size: 15px;
+        line-height: 22px;
+    }
+    .one h1{
+        font-size: 20px;
+        font-weight: 700;
+        line-height: 33px;
+        margin-bottom: 25px;
+    }
+    .one .layer-13 i{
+        padding:10px;
+    }
+    .layer-13.yes{
+        /* background-color: aqua; */
+        margin-bottom: 30px;
+    }
+
+    .bottom-f{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        /* background-color: teal;  */
+        padding: 30px 0;
+        gap: 20px;
+    }
+    .bottom-f p{
+        font-size: 8px;
+        order:2;
+    }
+    .bottom-links{
+        display: flex;
+        flex-direction: column;
+        /* background-color: #E7000B; */
+        order: 1;
+        width: 100%;
+        justify-content: space-around;
+    }
+    .bottom-links a{
+        font-size: 10px;
+    }
+
+    .input-group .email, .input-group .btn{
+        padding: 12px;
+        font-size: 12px;
+        line-height: 25px;
+
+    }
+    
+    .navbar{
+        flex-wrap: wrap;
+        padding: 12px 20px;
+    }
+    .nav-list{
+        order: 2;
+        display: flex;
+        width: 100%;
+        /* background-color: teal; */
+        justify-content: center;
+        align-items: center;
+        margin-top: 3px;
+    }
+    .logo{
+        order: 1;
+    }
+    .subscribe{
+        order: 3;
+        margin-top: 5px;
+        /* background-color: red; */
+        width: 100%;
+        text-align: center;
+    }
+    .subscribe .btn{
+        width: 60%;
+        font-size: 8px;
+        padding: 2px;
+    }
+    .layer-15{
+        margin: 0 3px;
+    }
+    .sec1{
+        display: flex;
+        flex-direction: column;
+
+        justify-content: center;
+        align-items: center;
+
+        width: 100%;
+    }
+    #section1{
+        width: 100%;
+    }
+    .img-sec1{
+        order: 1;
+    }
+    .cap-sec1{
+        order: 2;
+    }
+    .cap-sec1{
+        width: 100%;
+    }
+    .img-sec1{
+        width: 100%;
+    }
+    .img-sec1 .layer-17 #img img{
+        width: 95%;
+        position:relative;
+    }
+    .img-sec1 .layer-17 #img img{
+        transform: rotate(0deg);
+        z-index: 1;
+    }
+    .img-sec1 .layer-17 #img{
+        justify-content: center;
+        /* background-color: #00C950; */
+    }
+}
+
+/* Tablet */
+@media screen and (min-width: 576px) and (max-width: 768px){
+    .align{
+        width: 98%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+    .cont{
+        display: flex;
+        flex-direction: column;
+    }
+    .leftt{
+        width: 100%;
+    }
+    .rightt{
+        width: 100%;
+    }
+    .sec2{
+        display:flex;
+        flex-direction: column;
+        /* background-color: teal; */
+    }
+    .right{
+        width: 100%;
+    }
+    .left{
+        width: 100%;
+    }
+    .icons span{
+        font-size: 14px;
+        line-height: 22px;
+    }
+    .icons i{
+        padding: 10px;
+        width:40px;
+    }
+    .layer-7 .btn2 button{
+        padding: 20px;
+        font-size: 16px;
+    }
+    .leftt .caption{
+        font-size: 16px;
+    }
+    .leftt h4{
+        font-size: 22px;
+    }
+    .layer-10 .content{
+        font-size: 14px;
+    }
+    .img-cap .name{
+        font-size: 15px;
+    }
+    .img-cap .carer{
+        font-size: 13px;
+    }
+    .rightt .layer-6 h5{
+        font-size: 24px;
+    }
+    .img9 .image{
+        width:12%;
+        /* background-color:#E1306C; */
+        padding-right: 10px;
+        padding-bottom: 12px;
+    }
+    .layer-2 .image{
+        width: 50%;
+    }
+    .cap-sec4 h3, .cap-sec3 h3{
+        font-size: 28px;
+    }
+    .cap-sec4 p, .cap-sec3 p{
+        font-size: 14px;
+    }
+    .cap-sec4 div, .cap-sec3 div{
+        width: 100px;
+    }
+    .cap-sec1 .buttons{
+        /* background-color: tan; */
+        width: 100%;
+    }
+    .cap-sec1 .buttons .button1{
+        width: 50%;
+        font-size: 14px;
+        padding: 6px;
+    }
+    .cap-sec1 .buttons .button2{
+        width: 50%;
+        font-size: 14px;
+        padding: 6px;
+    }
+    .nav-list a{
+        font-size: 12px;
+    }
+    .logo span{
+        font-size: 22px;
+    }
+    .subscribe .btn{
+        padding: 6px;
+        font-size: 10px;
+    }
+    .top h3{
+        font-size: 25px;
+    }
+    .top div{
+        font-size: 10px;
+        padding: 0px 3px;
+        height: 40px;
+    }
+    .cap-sec1 .layer-17{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .cap-sec1 h2{
+        font-size: 60px;
+    }
+    .cap-sec1 p{
+        font-size: 22px;
+    }
+    .cap-sec1 .span1, .cap-sec1 .span2{
+        font-size: 60px;
+    }
+    /* parent of trending who have relative position */
+    .layer-17.yes{
+        /* background-color: teal; */
+        margin-right: 0px;
+    }
+    .trending{
+        top: -450px;
+        left: 5px;
+        z-index: 2;
+        transform: rotate(-15deg);
+    }
+    .sec1-stick{
+        padding:6px;
+        font-size: 13px;
+    }
+    .layer-2 .cap h4{
+        font-size: 18px;
+    }
+    .cap .spans div{
+        font-size: 10px;
+        /* background-color: #00C950; */
+    }
+    .cap p{
+        font-size: 14px;
+    }
+    .square1{
+        width: 120px;
+        height: 120px;
+        transform: rotate(-35deg);
+    }
+    .square2{
+        width: 100px;
+        height: 100px;
+        bottom:20px;
+
+        transform: rotate(-15deg);
+    }
+    .sqr1{
+        right: 40px;
+        top: 90px;
+        transform: rotate(-25deg);
+    }
+    .sqr2{
+        width: 100px;
+        height: 100px;
+        left: 30px;
+        top: 650px;
+        transform: rotate(-15deg);
+    }
+    .parent{
+        display:flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .parent .child{
+        width: 95%;
+        /* background-color: teal; */
+    }
+    .layer-16.yes{
+        margin-bottom: 28px;
+        margin-right: 0px;
+    }
+    .person1 .stick{
+        top:20px;
+        right:40px;
+        transform: rotate(15deg);
+        background-color: var(--color1);
+    }
+    .person2 .stick{
+        top:10px;
+        right:50px;
+        transform: rotate(-10deg);
+        background-color: var(--color2);
+
+        width: 70px;
+        text-align: center;
+    }
+    .person3 .stick{
+        top:20px;
+        right:50px;
+        transform: rotate(30deg);
+        background-color: var(--color3);
+
+        width: 70px;
+        text-align: center;
+    }
+
+    .top-f{
+        /* background-color: teal; */
+        display: flex;
+        flex-direction: column;
+        /* justify-content: space-between; */
+    }
+    .one, .two, .three{
+        width: 100%;
+    }
+    .layer-13.yes{
+        /* background-color: aqua; */
+        margin-bottom: 40px;
+    }
+    .layer-14.yes{
+        margin-right: 20px;
+    }
+    .bottom-f{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        /* background-color: teal;  */
+        padding: 30px 0;
+        gap: 20px;
+    }
+    .bottom-f p{
+        font-size: 12px;
+        order:2;
+    }
+    .bottom-links{
+        display: flex;
+        /* background-color: #E7000B; */
+        order: 1;
+        width: 100%;
+        justify-content: space-around;
+    }
+    .bottom-links a{
+        font-size: 12px;
+    }
+    .navbar{
+        flex-wrap: wrap;
+        padding: 12px 20px;
+    }
+    .nav-list{
+        order: 2;
+        display: flex;
+        width: 100%;
+        /* background-color: teal; */
+        justify-content: center;
+        align-items: center;
+        margin-top: 10px;
+    }
+    .logo{
+        order: 1;
+    }
+    .subscribe{
+        order: 3;
+        margin-top: 10px;
+        /* background-color: red; */
+        width: 100%;
+        text-align: center;
+    }
+    .subscribe .btn{
+        width: 60%;
+    }
+    .layer-15{
+        margin: 0 6px;
+    }
+    .sec1{
+        display: flex;
+        flex-direction: column;
+
+        justify-content: center;
+        align-items: center;
+
+        width: 100%;
+    }
+    #section1{
+        width: 100%;
+    }
+    .img-sec1{
+        order: 1;
+    }
+    .cap-sec1{
+        order: 2;
+    }
+    .cap-sec1{
+        width: 100%;
+    }
+    .img-sec1{
+        width: 100%;
+    }
+    .sec1-stick{
+        right: 15px;
+        transform: rotate(18deg);
+        z-index: 2;
+    }
+    .img-sec1 .layer-17 #img img{
+        width: 90%;
+    }
+    .img-sec1 .layer-17 #img img{
+        transform: rotate(0deg);
+        z-index: 1;
+    }
+    .img-sec1 .layer-17 #img{
+        justify-content: center;
+        /* background-color: #00C950; */
+    }
+}
+
+/* Small Laptop */
+@media screen and (min-width: 768px) and (max-width: 992px){
+    .align{
+        width: 90%;
+    }
+    .cont{
+        display: flex;
+        flex-direction: column;
+    }
+    .leftt{
+        width: 100%;
+    }
+    .rightt{
+        width: 100%;
+    }
+    .sec2{
+        display:flex;
+        flex-direction: column;
+        /* background-color: teal; */
+    }
+    .right{
+        width: 100%;
+    }
+    .left{
+        width: 100%;
+    }
+    .icons span{
+        font-size: 14px;
+        line-height: 22px;
+    }
+    .icons i{
+        padding: 10px;
+        width:40px;
+    }
+    .layer-7 .btn2 button{
+        padding: 20px;
+        font-size: 16px;
+    }
+    .leftt .caption{
+        font-size: 16px;
+    }
+    .leftt h4{
+        font-size: 22px;
+    }
+    .layer-10 .content{
+        font-size: 14px;
+    }
+    .img-cap .name{
+        font-size: 15px;
+    }
+    .img-cap .carer{
+        font-size: 13px;
+    }
+    .rightt .layer-6 h5{
+        font-size: 24px;
+    }
+    .img9 .image{
+        width:12%;
+        /* background-color:#E1306C; */
+        padding-right: 10px;
+        padding-bottom: 12px;
+    }
+    .layer-2 .image{
+        width: 50%;
+    }
+    .cap-sec4 h3, .cap-sec3 h3{
+        font-size: 35px;
+    }
+    .cap-sec4 p, .cap-sec3 p{
+        font-size: 16px;
+    }
+    .cap-sec4 div, .cap-sec3 div{
+        width: 130px;
+    }
+    .cap-sec1 .buttons .button1{
+        font-size: 10px;
+        padding: 6px;
+    }
+    .cap-sec1 .buttons .button2{
+        font-size: 10px;
+        padding: 6px;
+    }
+    .cap-sec1 p{
+        font-size: 15px;
+    }
+    .layer-15{
+        margin: 0 6px;
+    }
+    .nav-list a{
+        font-size: 12px;
+    }
+    .logo span{
+        font-size: 22px;
+    }
+    .subscribe .btn{
+        padding: 6px;
+        font-size: 10px;
+    }
+    .top h3{
+        font-size: 30px;
+    }
+    .top div{
+        font-size: 12px;
+        padding: 0 3px;
+    }
+    .cap-sec1 .span1, .cap-sec1 .span2{
+        font-size: 40px;
+    }
+    .cap-sec1 h2{
+        font-size: 50px;
+    }
+    .sec1-stick{
+        padding:6px;
+        font-size: 13px;
+    }
+    .layer-2 .cap h4{
+        font-size: 20px;
+        font-weight: 700;
+        line-height: 32px;
+    }
+    .cap .spans div{
+        font-size: 12px;
+    }
+    .cap p{
+        font-size: 16px;
+    }
+    .square1{
+        width: 120px;
+        height: 120px;
+        transform: rotate(-35deg);
+    }
+    .square2{
+        width: 100px;
+        height: 100px;
+        bottom:20px;
+
+        transform: rotate(-15deg);
+    }
+    .parent{
+        display:flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+    .layer-16.yes{
+        margin-bottom: 28px;
+        margin-right: 0px;
+    }
+    .person1 .stick{
+        top:20px;
+        right:40px;
+        transform: rotate(15deg);
+        background-color: var(--color1);
+    }
+    .person2 .stick{
+        top:10px;
+        right:50px;
+        transform: rotate(-10deg);
+        background-color: var(--color2);
+
+        width: 70px;
+        text-align: center;
+    }
+    .person3 .stick{
+        top:20px;
+        right:50px;
+        transform: rotate(30deg);
+        background-color: var(--color3);
+
+        width: 70px;
+        text-align: center;
+    }
+
+    .top-f{
+        /* background-color: teal; */
+        display: flex;
+        flex-direction: column;
+        /* justify-content: space-between; */
+    }
+    .one, .two, .three{
+        width: 100%;
+    }
+    .layer-13.yes{
+        /* background-color: aqua; */
+        margin-bottom: 40px;
+    }
+
+    .bottom-f{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        /* background-color: teal;  */
+        padding: 30px 0;
+        gap: 20px;
+    }
+    .bottom-f p{
+        font-size: 15px;
+        order:2;
+    }
+    .bottom-links{
+        display: flex;
+        /* background-color: #E7000B; */
+        order: 1;
+        width: 100%;
+        justify-content: space-around;
+    }
+    .bottom-links a{
+        font-size: 15px;
+    }
+    .img-sec1 .layer-17 #img img{
+        width: 95%;
+    }
+    .navbar{
+        flex-wrap: wrap;
+        padding: 12px 20px;
+    }
+    .nav-list{
+        order: 3;
+        display: flex;
+        width: 100%;
+        /* background-color: teal; */
+        justify-content: center;
+        align-items: center;
+        margin-top: 10px;
+    }
+    .logo{
+        order: 2;
+    }
+    .subscribe{
+        order: 1;
+    }
+}
+
+
+/* Laptop */
+@media screen and (min-width: 992px) and (max-width: 1199px){
+    .bottom-links a{
+        font-size: 12px;
+    }
+    .bottom-f p{
+        font-size: 12px;
+    }
+    .layer-14.yes{
+        margin-right: 18px;
+    }
+    .two h4, .three h4{
+        font-size: 16px;
+    }
+    .one h1{
+        font-size: 24px;
+    }
+    .one .layer-13 i{
+        background-color: var(--white);
+        padding:9px;
+        color: black;
+    }
+    .two a{
+        font-size: 14px;
+    }
+    .one p, .three p{
+        font-size: 15px;
+    }
+    .input-group .email{
+        padding: 14px;
+        font-size: 14px;
+    }
+    .input-group .btn{
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .cont{
+        display: flex;
+        flex-direction: column;
+    }
+    .leftt{
+        width: 100%;
+    }
+    .rightt{
+        width: 100%;
+    }
+    .icons span{
+        font-size: 14px;
+        line-height: 22px;
+    }
+    .icons i{
+        padding: 10px;
+        width:40px;
+    }
+    .layer-7 .btn2 button{
+        padding: 20px;
+        font-size: 16px;
+    }
+    .leftt .caption{
+        font-size: 16px;
+    }
+    .leftt h4{
+        font-size: 22px;
+    }
+    .layer-10 .content{
+        font-size: 15px;
+    }
+    .img-cap .name{
+        font-size: 16px;
+    }
+    .img-cap .carer{
+        font-size: 14px;
+    }
+    .rightt .layer-6 h5{
+        font-size: 25px;
+    }
+    .img9 .image{
+        width:10%;
+        /* background-color:#E1306C; */
+        padding-right: 10px;
+        padding-bottom: 12px;
+    }
+    .cap-sec4 h3, .cap-sec3 h3{
+        font-size: 38px;
+    }
+    .cap-sec4 p, .cap-sec3 p{
+        font-size: 18px;
+    }
+    
+    .person1 .stick{
+        right:-12px;
+        padding: 3px;
+        font-size: 10px;
+    }
+    .person2 .stick{
+        right:0px;
+        font-size: 10px;
+        padding: 3px;
+    }
+    .person3 .stick{
+        right:5px;
+        font-size: 10px;
+        padding: 3px;
+    }
+    .sec2{
+        display:flex;
+        flex-direction: column;
+        /* background-color: teal; */
+    }
+    .right{
+        width: 100%;
+    }
+    .left{
+        width: 100%;
+    }
+    .layer-2 .cap{
+        /* background-color: brown; */
+        padding: 20px 30px;
+    }
+    .cap-sec1 .buttons .button1{
+        font-size: 12px;
+        padding: 10px;
+    }
+    .cap-sec1 .buttons .button2{
+        font-size: 12px;
+        padding: 8px;
+    }
+    .cap-sec1 p{
+        font-size: 20px;
+    }
+    .layer-15{
+        margin: 0 8px;
+    }
+    .nav-list a{
+        font-size: 12px;
+    }
+    .logo span{
+        font-size: 22px;
+    }
+    .subscribe .btn{
+        padding: 6px;
+        font-size: 10px;
+    }
+    /* .top h3{
+        font-size: 35px;
+    }
+    .top div{
+        font-size: 14px;
+        padding: 0 3px;
+    }
+    .person1 .stick{
+        right:-5px;
+    } */
+    .cap-sec1 h2{
+        font-size: 55px;
+    }
+    .cap-sec1 .span1, .cap-sec1 .span2{
+        font-size: 50px;
+    }
+    .img-sec1 .layer-17 #img img{
+        width: 90%;
+    }
+}
+
+/* Large Laptop */
+@media screen and (min-width: 1200px) and (max-width: 1399px){
+    .bottom-links a{
+        font-size: 14px;
+        font-weight: 600;
+    }
+    .layer-14.yes{
+        margin-right: 20px;
+    }
+    .bottom-f p{
+        font-size: 14px;
+        font-weight: 600;
+    }
+    .two h4, .three h4{
+        font-size: 20px;
+        font-weight: 800;
+    }
+    .two a{
+        font-size: 16px;
+        font-weight: 600;
+    }
+    .one h1{
+        font-size: 28px;
+        font-weight: 800;
+    }
+    .one p, .three p{
+        font-size: 17px;
+    }
+    .input-group .email{
+        padding: 16px;
+        font-size: 16px;
+    }
+    .input-group .btn{
+        padding: 16px;
+        font-size: 16px;
+    }
+
+    .icons span{
+        font-size: 14px;
+        line-height: 25px;
+    }
+    .icons i{
+        padding: 12px;
+        width:45px;
+    }
+    .layer-7 .btn2 button{
+        padding: 25px;
+        font-size: 20px;
+    }
+    .leftt .caption{
+        font-size: 18px;
+    }
+    .leftt h4{
+        font-size: 25px;
+    }
+    .layer-10 .content{
+        font-size: 16px;
+    }
+    .img-cap .name{
+        font-size: 16px;
+    }
+    .img-cap .carer{
+        font-size: 12px;
+    }
+    .rightt .layer-6 h5{
+        font-size: 25px;
+    }
+    .layer-2 .image{
+        width: 40%;
+    }
+    .cap-sec1 .buttons .button1{
+        font-size: 16px;
+        padding: 12px;
+    }
+    .cap-sec1 .buttons .button2{
+        font-size: 16px;
+        padding: 10px;
+    }
+    .cap-sec1 p{
+        font-size: 22px;
+        padding: 15px;
+    }
+    .layer-15{
+        margin: 0 12px;
+    }
+    .nav-list a{
+        font-size: 12px;
+    }
+    .logo span{
+        font-size: 25px;
+    }
+    .subscribe .btn{
+        padding: 8px;
+        font-size: 12px;
+    }
+    .top h3{
+        font-size: 35px;
+    }
+    .top div{
+        font-size: 14px;
+        padding: 0 3px;
+    }
+    .person1 .stick{
+        right:-5px;
+    }
+}
+
+/* Desktop */
+@media screen and (min-width: 1400px){
+
+}
